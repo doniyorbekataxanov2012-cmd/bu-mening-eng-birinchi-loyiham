@@ -1,9 +1,5 @@
 # bu-mening-eng-birinchi-loyiham
-## bu mening eng birinchi loyiham 
-** animator bot ** 
--Canva
--Animaker
--Powtoon
+## animation learn perfect 
 ** afzalliklari
 1. reklama chiqmaydi.
 2.  2x pul to'lanadi
